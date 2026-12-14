@@ -1,0 +1,621 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gerald Perilla | Portfolio</title>
+
+    <meta name="description" content="Personal portfolio of Gerald M. Perilla, a third-year BS Information Technology student majoring in Business Analytics.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">Portfolio<span>.</span></a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="navMenu">
+
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HOME SECTION -->
+        <section class="hero section" id="home">
+
+            <div class="container hero-container">
+
+                <div class="hero-content reveal">
+
+                    <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+                    <h1>
+                        Hi, I'm Gerald.
+                        <span>An IT Student & Aspiring Developer.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        I'm a third-year Bachelor of Science in Information
+                        Technology student majoring in Business Analytics
+                        at Batangas State University – JPLPC Malvar Campus.
+
+                        I enjoy building digital solutions and exploring
+                        technology, web development, and data analytics.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            Explore My Work
+                        </a>
+
+                        <a href="#contact" class="btn btn-secondary">
+                            Get in Touch
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="https://github.com/"
+                           target="_blank"
+                           rel="noopener noreferrer">GitHub ↗</a>
+
+                        <a href="https://www.linkedin.com/"
+                           target="_blank"
+                           rel="noopener noreferrer">LinkedIn ↗</a>
+                    </div>
+
+                </div>
+
+                <div class="hero-image reveal">
+                    <div class="profile-frame">
+                        <img src="assets/images/profile.png"
+                             alt="Gerald M. Perilla profile picture">
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION WITH EDUCATION -->
+        <section class="about section" id="about">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="eyebrow">GET TO KNOW ME</p>
+                    <h2>About Me</h2>
+                    <p>A little introduction about who I am and my background.</p>
+                </div>
+
+                <div class="about-content reveal">
+
+                    <div class="about-text">
+
+                        <h3>Curious about technology. Passionate about learning.</h3>
+
+                        <p>
+                            I am a third-year Bachelor of Science in Information
+                            Technology student majoring in Business Analytics
+                            at Batangas State University – JPLPC Malvar Campus.
+                        </p>
+
+                        <p>
+                            I have an interest in web development, database
+                            management, and data analytics. I enjoy learning
+                            new technologies and applying my knowledge to
+                            academic projects and practical challenges.
+                        </p>
+
+                        <p>
+                            My goal is to continuously improve my technical
+                            skills and develop useful, user-friendly digital
+                            solutions.
+                        </p>
+
+                    </div>
+
+                    <div class="about-details">
+
+                        <div class="detail-item">
+                            <span class="detail-label">Name</span>
+                            <span class="detail-value">Gerald M. Perilla</span>
+                        </div>
+
+                        <div class="detail-item">
+                            <span class="detail-label">Degree</span>
+                            <span class="detail-value">
+                                Bachelor of Science in Information Technology
+                            </span>
+                        </div>
+
+                        <div class="detail-item">
+                            <span class="detail-label">Major</span>
+                            <span class="detail-value">Business Analytics</span>
+                        </div>
+
+                        <div class="detail-item">
+                            <span class="detail-label">University</span>
+                            <span class="detail-value">
+                                Batangas State University – JPLPC Malvar Campus
+                            </span>
+                        </div>
+
+                        <div class="detail-item">
+                            <span class="detail-label">Year Level</span>
+                            <span class="detail-value">Third Year Student</span>
+                        </div>
+
+                        <div class="detail-item">
+                            <span class="detail-label">Location</span>
+                            <span class="detail-value">Philippines</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS SECTION -->
+        <section class="skills section" id="skills">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="eyebrow">WHAT I WORK WITH</p>
+                    <h2>Skills & Technologies</h2>
+                    <p>Technologies and tools I have learned and worked with.</p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card reveal">
+                        <i class="devicon-html5-plain colored"></i>
+                        <h3>HTML5</h3>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <i class="devicon-css3-plain colored"></i>
+                        <h3>CSS3</h3>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <i class="devicon-javascript-plain colored"></i>
+                        <h3>JavaScript</h3>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <i class="devicon-php-plain colored"></i>
+                        <h3>PHP</h3>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <i class="devicon-java-plain colored"></i>
+                        <h3>Java</h3>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <i class="devicon-python-plain colored"></i>
+                        <h3>Python</h3>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <i class="devicon-mysql-plain colored"></i>
+                        <h3>MySQL</h3>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <i class="devicon-github-original"></i>
+                        <h3>GitHub</h3>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <i class="devicon-git-plain colored"></i>
+                        <h3>Git</h3>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <span class="skill-logo excel-logo"
+                              role="img"
+                              aria-label="Microsoft Excel logo"></span>
+                        <h3>Excel</h3>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <span class="skill-logo tableau-logo"
+                              role="img"
+                              aria-label="Tableau logo"></span>
+                        <h3>Tableau</h3>
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+        <section class="projects section" id="projects">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="eyebrow">SELECTED WORK</p>
+                    <h2>Featured Projects</h2>
+                    <p>
+                        Some of the academic projects and systems
+                        I have worked on.
+                    </p>
+                </div>
+
+                <div class="project-slider reveal">
+
+                    <div class="project-track" id="projectTrack">
+
+                    <!-- PROJECT 1 -->
+                    <article class="project-card reveal">
+
+                        <div class="project-number">01 / WEB DEVELOPMENT</div>
+
+                        <div class="project-image">
+                            <img src="assets/images/projects/bella-vista.png"
+                                 alt="Bella Vista Oasis Spa project screenshot"
+                                 loading="lazy">
+                        </div>
+
+                        <div class="project-content">
+
+                            <h3>Bella Vista Oasis Spa</h3>
+
+                            <p>
+                                A website and management system designed
+                                to support spa services, customer bookings,
+                                customer accounts, and administrative operations.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                            </div>
+
+                            <a href="https://bella-vista-v3.netlify.app/index.html"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="project-link">
+                                View Project ↗
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 2 -->
+                    <article class="project-card reveal">
+
+                        <div class="project-number">02 / RESEARCH SYSTEM</div>
+
+                        <div class="project-image">
+                            <img src="assets/images/projects/research-sync.png"
+                                 alt="ResearchSync project screenshot"
+                                 loading="lazy">
+                        </div>
+
+                        <div class="project-content">
+
+                            <h3>ResearchSync</h3>
+
+                            <p>
+                                A proposed web-based research management system
+                                focused on intelligent document organization,
+                                task prioritization, and progress monitoring.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                            </div>
+
+                            <a href="https://github.com/"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="project-link">
+                                View Project ↗
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 3 -->
+                    <article class="project-card reveal">
+
+                        <div class="project-number">03 / WEB DEVELOPMENT</div>
+
+                        <div class="project-image">
+                            <img src="assets/images/projects/ala-metro.png"
+                                 alt="Third project screenshot"
+                                 loading="lazy">
+                        </div>
+
+                        <div class="project-content">
+
+                            <h3>Ala-Metro: Digital Bus Fare and Ticketing System</h3>
+
+                            <p>
+                               The project aims to develop a Bus Management and Ticketing System using Java and MySQL 
+                               to manage routes, schedules, passenger records, ticket bookings, and payments efficiently.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>Java</span>
+                                <span>MySQL</span>
+                                <span>Apache NetBeans</span>
+                            </div>
+
+                            <a href="https://github.com/dev-gerald2024/Ala-Metro-Digital-Bus-Fare-Ticketing-System"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="project-link">
+                                View Project ↗
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    </div>
+
+                </div>
+
+                <div class="project-controls">
+
+                    <div class="project-dots" id="projectDots"></div>
+
+                    <div class="project-arrows">
+                        <button class="slider-btn" id="projectPrev" aria-label="Previous projects">&#8592;</button>
+                        <button class="slider-btn" id="projectNext" aria-label="Next projects">&#8594;</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACHIEVEMENTS SECTION -->
+        <section class="achievements section" id="achievements">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="eyebrow">MILESTONES & RECOGNITION</p>
+                    <h2>Achievements</h2>
+                    <p>
+                        accomplishments, and milestones
+                        throughout my learning journey.
+                    </p>
+                </div>
+
+                <div class="achievement-slider reveal">
+
+                    <div class="achievement-track" id="achievementTrack">
+
+                        <!-- ACHIEVEMENT 1 -->
+                        <article class="achievement-card">
+
+                            <div class="achievement-image">
+                                <img src="assets/achievements/dlsl.jpeg"
+                                     alt="First achievement certificate"
+                                     loading="lazy">
+                            </div>
+
+                            <div class="achievement-content">
+                                <span class="achievement-category">COMPETITION</span>
+                                <h3>De Lasalle Lipa-IT Quiz Bee and Web Design: 2nd Place</h3>
+                                <p>
+                                    In celebration of De La Salle Lipa’s 61st founding anniversary, the Students’ 
+                                    IT Skills Competition aims to enhance the IT knowledge and skills of SHS students in Batangas 
+                                    while promoting and recognizing talented, globally competitive students.
+                                </p>
+                                <span class="achievement-date">2024</span>
+                            </div>
+
+                        </article>
+
+
+                        <!-- ACHIEVEMENT 2 -->
+                        <article class="achievement-card">
+
+                            <div class="achievement-image">
+                                <img src="assets/achievements/mapua.jpg"
+                                     alt="Second achievement certificate"
+                                     loading="lazy">
+                            </div>
+
+                            <div class="achievement-content">
+                                <span class="achievement-category">COMPETITION</span>
+                                <h3>Mapua Malayan Colleges Laguna-CodeX Inter-SHS Programming Competition: Participant</h3>
+                                <p>
+                                    The 3rd CodeX Inter-SHS Programming Competition, held on April 20, 2024, welcomes Grade 11 and 12 students 
+                                    nationwide to showcase their logical and analytical skills through programming challenges, 
+                                    learn problem-solving strategies from experts, and connect with fellow participants.
+                                </p>
+                                <span class="achievement-date">2024</span>
+                            </div>
+
+                        </article>
+
+
+                        <!-- ACHIEVEMENT 3 -->
+                        <article class="achievement-card">
+
+                            <div class="achievement-image">
+                                <img src="assets/achievements/hackaton.jpeg"
+                                     alt="Third achievement certificate"
+                                     loading="lazy">
+                            </div>
+
+                            <div class="achievement-content">
+                                <span class="achievement-category">HACKATHON</span>
+                                <h3>EGovPH Hackathon 2026: Collaborative Solutions for a Better Philippines: Participant</h3>
+                                <p>
+                                    The eGovPH Hackathon 2026, held on July 21–22 at SMX Convention Center Aura, Taguig City, 
+                                    brought together teams of developers, designers, and innovators to create digital solutions 
+                                    using eGovPH APIs to enhance public services and the eGovPH Super App.
+                                </p>
+                                <span class="achievement-date">2026</span>
+                            </div>
+
+                        </article>
+
+
+                    </div>
+
+                </div>
+
+                <div class="achievement-controls">
+
+                    <div class="achievement-dots" id="achievementDots"></div>
+
+                    <div class="achievement-arrows">
+
+                        <button class="slider-btn"
+                                id="achievementPrev"
+                                aria-label="Previous achievements">
+                            &#8592;
+                        </button>
+
+                        <button class="slider-btn"
+                                id="achievementNext"
+                                aria-label="Next achievements">
+                            &#8594;
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="contact section" id="contact">
+
+            <div class="container">
+
+                <div class="contact-content reveal">
+
+                    <p class="eyebrow">LET'S CONNECT</p>
+
+                    <h2>Have a project or opportunity in mind?</h2>
+
+                    <p>
+                        I'm always open to learning, collaborating,
+                        and connecting with people who share an interest
+                        in technology and innovation.
+                    </p>
+
+                    <a href="mailto:perillagerald564@gmail.com"
+                       class="btn btn-primary">
+                        Send Me an Email
+                    </a>
+
+                    <div class="contact-socials">
+
+                        <a href="https://github.com/dev-gerald2024"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            GitHub ↗
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/gerald-perilla-525977432/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            LinkedIn ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#home" class="logo">Portfolio<span>.</span></a>
+
+            <p>Designed & built with care.</p>
+
+            <p>
+                &copy; <span id="currentYear"></span>
+                Gerald M. Perilla. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
