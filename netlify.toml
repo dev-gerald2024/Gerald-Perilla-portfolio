@@ -1,0 +1,3 @@
+[build]
+  # The portfolio's files live in this folder, so publish it as the site root.
+  publish = "Personal Website"
